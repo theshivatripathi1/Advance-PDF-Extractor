@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+python-multipart
+
+paddleocr==3.0.0
+paddlepaddle==3.0.0
+paddlex==3.0.0
+
+numpy==1.24.4
+opencv-contrib-python==4.10.0.84
+pillow==12.0.0
+pdf2image==1.17.0
+
+streamlit
+requests
+python-dotenv
